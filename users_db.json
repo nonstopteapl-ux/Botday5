@@ -1,0 +1,40 @@
+{
+  "8537693010": {
+    "user_id": 8537693010,
+    "username": "cursorNFTbot",
+    "first_name": "NFT",
+    "stars": 0,
+    "nft_contest": false,
+    "referrals": [],
+    "reposts": [],
+    "donations": 0,
+    "created_at": "2026-02-07T17:11:22.088770",
+    "updated_at": "2026-02-07T17:11:22.088770"
+  },
+  "8327166310": {
+    "user_id": 8327166310,
+    "username": "user_8327166310",
+    "first_name": "Игорь",
+    "stars": 10,
+    "nft_contest": false,
+    "referrals": [],
+    "reposts": [
+      "nft_post_1"
+    ],
+    "donations": 0,
+    "created_at": "2026-02-07T17:52:36.199620",
+    "updated_at": "2026-02-07T17:53:18.203570"
+  },
+  "6081283013": {
+    "user_id": 6081283013,
+    "username": "cursorNFT",
+    "first_name": "Игорь",
+    "stars": 0,
+    "nft_contest": false,
+    "referrals": [],
+    "reposts": [],
+    "donations": 0,
+    "created_at": "2026-02-09T12:37:11.602748",
+    "updated_at": "2026-02-09T12:37:11.602748"
+  }
+}

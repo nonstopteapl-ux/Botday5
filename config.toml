@@ -1,0 +1,25 @@
+[bot]
+token = "8537693010:AAHfyHODVPHjJoK5NwwYvzTuOOyrb-oja5w"
+admin_id = 123456789
+bot_channel = "https://t.me/your_bot_channel"
+
+[google_sheets]
+spreadsheet_id = "YOUR_SPREADSHEET_ID_HERE"
+credentials_file = "credentials.json"
+
+[channels]
+channel_1 = "https://t.me/channel1"
+channel_2 = "https://t.me/channel2"
+channel_3 = "https://t.me/channel3"
+channel_4 = "https://t.me/channel4"
+channel_5 = "https://t.me/channel5"
+
+[links]
+nft_guide = "https://t.me/your_nft_guide"
+admin_username = "your_admin_username"
+
+[stars]
+nft_contest = 10
+repost = 10
+referral_3 = 5
+referral_6 = 10

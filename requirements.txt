@@ -1,0 +1,13 @@
+aiogram>=3.0.0
+aiohttp[speedups]==3.9.5
+ujson
+aiodns
+gspread>=5.10.0
+google-auth>=2.25.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.2.0
+structlog>=23.2.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+toml>=0.10.2
+python-dotenv>=1.0.0
